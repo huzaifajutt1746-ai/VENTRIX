@@ -22,12 +22,6 @@ HOW TO CHANGE COLOURS
   Open css/style.css and edit the variables in the :root block
   at the top. Every page updates automatically.
 
-NOTES
-  - All text, numbers and contact details are sample content.
-    Replace them with your real information.
-  - The contact form does not send messages yet (no JavaScript).
-
-
 VISUAL UPDATE
 All added illustrations are stored locally in the images/ folder as SVG files.
 The HTML pages reference these local files; no external image hosting is required.
